@@ -1,0 +1,4 @@
+# Agent Learning System - 依赖
+
+# 核心依赖
+networkx>=2.8.0  # 技能图谱分析

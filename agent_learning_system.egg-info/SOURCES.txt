@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+agent_learning_system.egg-info/PKG-INFO
+agent_learning_system.egg-info/SOURCES.txt
+agent_learning_system.egg-info/dependency_links.txt
+agent_learning_system.egg-info/not-zip-safe
+agent_learning_system.egg-info/requires.txt
+agent_learning_system.egg-info/top_level.txt

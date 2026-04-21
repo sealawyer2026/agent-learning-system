@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-learning-system"
+version = "1.0.0"
+description = "Self-evolving AI Agent Learning Framework"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Hermes Agent Learning System", email = "contact@hermes-ai.dev"}
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+dependencies = [
+    "networkx>=2.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/hermes-ai/agent-learning-system"
+Documentation = "https://github.com/hermes-ai/agent-learning-system#readme"
+Repository = "https://github.com/hermes-ai/agent-learning-system"
+Issues = "https://github.com/hermes-ai/agent-learning-system/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent_learning_system*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
